@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="builder-container">
+    
+   
+    <div class="form-container">
+      <h1>Resume Builder</h1>
+
+      
+      <label>Choose Template:</label>
+      <select id="templateSelect">
+        <option value="template1">Modern</option>
+        <option value="template2">Minimal</option>
+        <option value="template3">Creative</option>
+      </select>
+
+      <h2>Personal Info</h2>
+      <input type="text" id="nameInput" placeholder="Your Name">
+      <input type="text" id="emailInput" placeholder="Email">
+      <input type="text" id="phoneInput" placeholder="Phone">
+
+      <h2>About Me</h2>
+      <textarea id="aboutInput" placeholder="Write a short summary..."></textarea>
+
+      <h2>Skills</h2>
+      <textarea id="skillsInput" placeholder="e.g. Python, React, ML"></textarea>
+
+      <h2>Experience</h2>
+      <textarea id="experienceInput" placeholder="Job Title - Company (Year)"></textarea>
+
+      <button onclick="downloadPDF()">Download Resume</button>
+    </div>
+
+    
+    <div class="resume-container">
+      <div id="resumePreview" class="template1">
+        <h1 id="namePreview">Your Name</h1>
+        <p id="contactPreview">Email | Phone</p>
+        <h2>About Me</h2>
+        <p id="aboutPreview"></p>
+        <h2>Skills</h2>
+        <p id="skillsPreview"></p>
+        <h2>Experience</h2>
+        <p id="experiencePreview"></p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
